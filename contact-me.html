@@ -1,0 +1,190 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatuma | Home</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+<nav class="navbar navbar-expand-lg navbar-light bg-light py-3 shadow-sm">
+  <div class="container">
+
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold fs-4" href="index.html" style="color:#0a82f3;">
+      Nalwanga Fatuma
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold mx-2" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold mx-2" href="about-me.html">About-Me</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold mx-2" href="projects.html">Projects</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold mx-2" href="skills.html">Skills</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold mx-2" href="contact-me.html">Contact-Me</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Bootstrap CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<style>
+    /* Page Theme */
+    #contact {
+        background: #f8f6fb;
+        padding: 80px 0;
+    }
+
+    #contact h2 {
+        font-weight: 800;
+        color: #0a82f3;
+        margin-bottom: 30px;
+    }
+
+    /* Cards */
+    .contact-card {
+        background: #fff;
+        border-radius: 18px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        padding: 35px;
+        transition: 0.3s;
+    }
+    .contact-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 25px rgba(0,0,0,0.12);
+    }
+
+    /* Icons */
+    .contact-icon {
+        font-size: 1.4rem;
+        color: #0a82f3;
+        margin-right: 12px;
+    }
+
+    /* Social Icons */
+    .social-icons i {
+        font-size: 1.4rem;
+        color: #0a82f3;
+        margin-right: 18px;
+        transition: 0.3s;
+        cursor: pointer;
+    }
+    .social-icons i:hover {
+        color: #0a82f3;
+        transform: scale(1.2);
+    }
+
+    /* Button */
+    .btn-custom {
+        background: #0a82f3;
+        border-radius: 25px;
+        padding: 10px 30px;
+        color: white;
+        transition: 0.3s;
+    }
+    .btn-custom:hover {
+        background: #0a82f3;
+        color: #fff;
+        transform: translateY(-3px);
+    }
+
+    /* Input Styles */
+    .form-control {
+        border-radius: 12px;
+        padding: 12px;
+        border: 1px solid #ddd;
+    }
+    .form-control:focus {
+        border-color: #0a82f3;
+        box-shadow: 0 0 0 0.2rem #0a82f3(140, 91, 255, 0.25);
+    }
+</style>
+
+<section id="contact">
+    <div class="container">
+
+        <h2 class="text-center">Get In Touch</h2>
+
+        <div class="row gy-4 align-items-center">
+
+            <!-- LEFT: CONTACT INFO -->
+            <div class="col-lg-5">
+                <div class="contact-card">
+
+                    <h4 class="mb-3 fw-bold">Contact Info</h4>
+
+                    <p><i class="bi bi-envelope contact-icon"></i> fatuma.nalwanga18@gmail.com</p>
+                    <p><i class="bi bi-telephone contact-icon"></i> +256 774094212</p>
+                    <p><i class="bi bi-geo-alt contact-icon"></i> Kampala, Uganda</p>
+
+                    <div class="mt-4 social-icons">
+                        <i class="bi bi-linkedin"></i>
+                        <i class="bi bi-github"></i>
+                        <i class="bi bi-twitter"></i>
+                        <i class="bi bi-whatsapp"></i>
+                        <i class="bi bi-facebook"></i>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- RIGHT: EMAIL FORM -->
+            <div class="col-lg-5">
+                <div class="contact-card">
+
+                    <h4 class="mb-3 fw-bold">Send Me a Message</h4>
+
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-custom">
+                            Send Message
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
